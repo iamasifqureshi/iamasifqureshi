@@ -1,6 +1,7 @@
 # Hi, I'm Asif Qureshi 👋
 
-### Product Builder | Scaling Products from 0 → Millions of Users • Strategy & Innovation • Growth & Monetization • AI-Native Product Development • Vibe Coding
+### Product Builder | Scaling Products from 0 → Millions of Users • Strategy & Innovation
+### Growth & Monetization • AI-Native Product Development • Vibe Coding
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asif-qurashi/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamasifqureshi@yahoo.com)
@@ -13,6 +14,7 @@
 I'm a Lead Product Manager and Product Builder with over a decade of experience building, launching, managing, and scaling digital products across B2B and B2C environments.
 
 My professional journey started in software development before progressing into product management, enterprise delivery, product strategy, growth, and innovation. This technical and business background allows me to bridge the gap between executive leadership, customer needs, and engineering teams. My experience covers the complete product lifecycle, from problem discovery, market research, competitive intelligence, customer validation, and 0→1 product development to product-market fit, go-to-market, growth, monetization, retention, and scaling.
+
 Throughout my career, I have worked on consumer platforms serving millions of users, large-scale OTT and live sports streaming platforms, enterprise healthcare solutions, global B2B marketplaces, fintech products, and digital transformation initiatives.My focus is on building products that not only solve meaningful customer problems but also contribute to revenue generation, operational efficiency, cost optimization, and sustainable business growth.
 
 ### Areas of Expertise
