@@ -1,8 +1,8 @@
 # Hi, I'm Asif Qureshi 👋
 
-### Senior Product Manager • Strategy & Innovation Leader • AI-Native Product Builder
+### AI-Native Product Builder • Strategy & Innovation Leader
 
-**Product Leadership | Business Strategy | Growth & Monetization | Digital Transformation | AI-Native Product Development | Vibe Coding**
+**Business Strategy | Growth & Monetization | Digital Transformation | Vibe Coding**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asif-qurashi/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamasifqureshi@yahoo.com)
