@@ -36,7 +36,7 @@ Throughout my career, I have worked on consumer platforms serving millions of us
 
 | Key Metric | Business Impact |
 | :--- | :--- |
-| **150K → 1M+ Users** | Consumer platform growth within two quarters |
+| **10K → 1M+ Users** | Consumer platform growth within two quarters |
 | **Fewer than 10 → 70K DAU** | Daily active user growth within six months |
 | **9M+ Concurrent Users** | Large-scale OTT and live sports streaming |
 | **99.9% Uptime** | Platform reliability during major live events |
@@ -320,7 +320,7 @@ My responsibilities include product vision, strategy, roadmap planning, product 
 
 **Selected achievements:**
 
-- Scaled the platform from 150K to 1M+ users within two quarters.
+- Scaled the platform from 10K to 1M+ users within two quarters.
 - Increased daily active users from fewer than 10 to 70K within six months.
 - Increased average daily time spent by 25 minutes.
 - Increased active monthly earners by 60%.
